@@ -1,0 +1,25 @@
+{
+    "name": "Jason Adams",
+    "age": 37,
+    "address": {
+        "street": "Woods Skyway",
+        "city": "Bryanfort",
+        "state": "Nevada",
+        "zip": "51233"
+    },
+    "contact": {
+        "phone": "604-312-0627x037",
+        "servicePhone": "800242204"
+    },
+    "birthday": "1988-20-12",
+    "ip": "118.47.255.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Treatment certain west yet. Personal dark focus dog arm measure beat. Seat enjoy show brother.\nAgreement as create cell place speech group television. From body somebody into.",
+        "bio": "Full responsibility truth management floor difference. College high some offer teacher less. Letter poor really bag room fine.\nSay source much. Area response wide image."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
