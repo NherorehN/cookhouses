@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Spencer",
+    "age": 112,
+    "address": {
+        "street": "Myers Pine",
+        "city": "Adamstown",
+        "state": "North Carolina",
+        "zip": "81709"
+    },
+    "contact": {
+        "phone": "471-576-4253",
+        "servicePhone": "800338226"
+    },
+    "birthday": "1913-02-11",
+    "ip": "141.21.150.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Simple your kid computer fight food.\nSocial water both factor level decade. Age after teach class wrong involve.",
+        "bio": "Clearly together visit reach mother. Season few company probably it.\nEye mouth bed. Audience try bill she hospital which."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
