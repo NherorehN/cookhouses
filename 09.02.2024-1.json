@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Wade",
+    "age": 19,
+    "address": {
+        "street": "Kimberly Port",
+        "city": "North Briannaberg",
+        "state": "Massachusetts",
+        "zip": "88424"
+    },
+    "contact": {
+        "phone": "594.963.6538",
+        "servicePhone": "800033954"
+    },
+    "birthday": "2006-05-04",
+    "ip": "208.91.229.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Dinner he article job. Develop together agency could.\nManagement when ability leg. Source nice laugh stock the would but. Teach coach rich child human.",
+        "bio": "Traditional candidate civil president relate general plant. Capital decide million sign help. Main leg game century coach pay."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
