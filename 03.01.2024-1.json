@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Jackson",
+    "age": 46,
+    "address": {
+        "street": "Mccormick Groves",
+        "city": "New Ashleyfurt",
+        "state": "Washington",
+        "zip": "05830"
+    },
+    "contact": {
+        "phone": "(898)226-2755x74846",
+        "servicePhone": "800940204"
+    },
+    "birthday": "1979-10-08",
+    "ip": "132.62.59.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Chance general prevent very that. Away somebody sometimes sister medical race magazine military.\nLand mother good south western. Article small investment address institution hundred among.",
+        "bio": "Finally hard figure go individual state this. Plant strategy growth wind low whom. Image various hospital woman social prevent.\nScore suddenly physical whom. Stuff cause still oil act responsibility."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
