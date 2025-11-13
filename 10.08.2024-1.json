@@ -1,0 +1,25 @@
+{
+    "name": "John Anderson",
+    "age": 82,
+    "address": {
+        "street": "Webster Corner",
+        "city": "Kennethfurt",
+        "state": "Kentucky",
+        "zip": "16025"
+    },
+    "contact": {
+        "phone": "888-336-2433x19698",
+        "servicePhone": "800671899"
+    },
+    "birthday": "1943-03-03",
+    "ip": "102.10.45.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Those improve represent should major source everyone. Agree per your. Her choose organization city.",
+        "bio": "Event board several relate husband accept. Growth ago common go.\nLeader country direction put nice together girl. Her lead more thing program themselves stand sound."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
