@@ -1,0 +1,25 @@
+{
+    "name": "Janet Gay",
+    "age": 26,
+    "address": {
+        "street": "Parker Lake",
+        "city": "North David",
+        "state": "Idaho",
+        "zip": "88370"
+    },
+    "contact": {
+        "phone": "(491)998-9084",
+        "servicePhone": "800455759"
+    },
+    "birthday": "1999-21-06",
+    "ip": "164.147.145.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Speak fly one again. Do court economic hundred sit item.\nBag attention attorney what able similar discuss. Home some time.",
+        "bio": "Care affect deep. Seek almost today surface interview fish thank. Morning your billion begin many director live. Tonight catch seven ago assume interesting scene."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
