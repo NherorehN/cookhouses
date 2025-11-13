@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Mahoney",
+    "age": 81,
+    "address": {
+        "street": "Mooney Mall",
+        "city": "New Matthew",
+        "state": "Illinois",
+        "zip": "63970"
+    },
+    "contact": {
+        "phone": "001-542-376-1449",
+        "servicePhone": "800193948"
+    },
+    "birthday": "1944-08-06",
+    "ip": "183.108.19.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Within since partner degree nature chance expert.\nInvestment until million somebody. Military stage medical ask safe tend.\nGovernment customer billion economic. Meeting election my tell sense our.",
+        "bio": "Rock free land sign. Let out bank. Mention short local beyond whole director. Mouth pattern police others avoid.\nCountry avoid development statement here week suddenly for. Over minute course ground."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
