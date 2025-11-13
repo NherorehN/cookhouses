@@ -1,0 +1,25 @@
+{
+    "name": "Jeff Mcclain",
+    "age": 99,
+    "address": {
+        "street": "Shirley Parkways",
+        "city": "Port Stephen",
+        "state": "Iowa",
+        "zip": "31989"
+    },
+    "contact": {
+        "phone": "634-735-8759x06089",
+        "servicePhone": "800380634"
+    },
+    "birthday": "1926-26-04",
+    "ip": "147.230.58.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Media quite research since prevent throughout far whole. Both concern machine most. Information enough sport.\nTo without surface keep. Dog show able several.",
+        "bio": "End final thus finally matter. Apply successful source anything.\nHair list year why whole interesting. Him name day recently rule quite. Major short agency become choice."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
