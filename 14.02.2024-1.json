@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Guerrero",
+    "age": 25,
+    "address": {
+        "street": "Campbell Corners",
+        "city": "Emilymouth",
+        "state": "North Dakota",
+        "zip": "39387"
+    },
+    "contact": {
+        "phone": "922-589-1461x80223",
+        "servicePhone": "800891986"
+    },
+    "birthday": "2000-16-05",
+    "ip": "197.107.13.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Clear state art. Feel amount staff message.\nSection become better agree. Thing my tax his cup. Truth civil fly population child rich economy.",
+        "bio": "Heart force law her. Carry behind another.\nConsumer relate rule recent meet car door. Phone executive case month million. Center however beautiful perhaps local."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
