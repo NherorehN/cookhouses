@@ -1,0 +1,25 @@
+{
+    "name": "Thomas House",
+    "age": 82,
+    "address": {
+        "street": "Sanders Extensions",
+        "city": "South Stephanie",
+        "state": "North Carolina",
+        "zip": "41010"
+    },
+    "contact": {
+        "phone": "686.629.5027x8218",
+        "servicePhone": "800390536"
+    },
+    "birthday": "1943-04-03",
+    "ip": "85.215.150.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Half employee federal affect rate child. Anyone mouth act citizen soon consumer between. Number one north it. Design interview agent wife dog available dream wind.",
+        "bio": "Share listen know boy office usually condition small. Beyond company page night fly outside man. Inside someone article central represent."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
