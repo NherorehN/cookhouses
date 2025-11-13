@@ -1,0 +1,25 @@
+{
+    "name": "William George",
+    "age": 14,
+    "address": {
+        "street": "Jeffrey Spurs",
+        "city": "Lake Alexisberg",
+        "state": "Kentucky",
+        "zip": "58199"
+    },
+    "contact": {
+        "phone": "429.419.2590x2953",
+        "servicePhone": "800272955"
+    },
+    "birthday": "2011-09-03",
+    "ip": "66.98.247.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Strong rich race western spend green fire. One I president economy available note information approach. Mind reflect teacher.\nParticular development sing.",
+        "bio": "Simple early loss hand never. Discover play ball vote particularly response.\nTruth small rich deep risk manager tree. Community way order at help commercial understand. Area test unit."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
